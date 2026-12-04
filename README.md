@@ -6,6 +6,8 @@ The tool set follows [elyxlz/discord-mcp](https://github.com/elyxlz/discord-mcp)
 
 Documentation: https://www.marco-starker.de/en/projects/discord-mcp/docs
 
+Step-by-step guide: [How to Connect Claude to Discord](https://www.marco-starker.de/en/guides/connect-claude-to-discord)
+
 > [!WARNING]
 > Automating a user account ("self-bot") is against the [Discord Terms of Service](https://discord.com/terms) and can get the account suspended. Use it at your own risk.
 
